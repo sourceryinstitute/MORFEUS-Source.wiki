@@ -1,4 +1,4 @@
-:skull_and_crossbones: :construction: :warning: __EDITS MADE TO THE WIKI AT [nrc-fuels/MORFEUS-mirror/wiki] WILL BE LOST!!!__ :warning: :construction: :skull_and_crossbones:
+:skull_and_crossbones: :warning: __EDITS MADE TO THE WIKI AT [nrc-fuels/MORFEUS-mirror/wiki] WILL BE LOST!!!__ :warning: :skull_and_crossbones:
 
 Welcome to the MORFEUS-Source wiki!
 
