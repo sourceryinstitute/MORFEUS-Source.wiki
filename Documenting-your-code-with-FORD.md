@@ -130,4 +130,4 @@ the [style guide] page in this wiki.
 [command line]: https://github.com/cmacmackin/ford/wiki/Command-Line-Options
 [included]: https://github.com/cmacmackin/ford/wiki/Writing-Documentation#include-capabilities
 [writing documentation]: https://github.com/cmacmackin/ford/wiki/Writing-Documentation
-[style guide]: https://github.com/kgeelhood/FRAPCON4.1/wiki/Code-Style-Guidelines
+[style guide]: https://github.com/sourceryinstitute/MORFEUS-Source/wiki/Code-Style-Guidelines
