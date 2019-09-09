@@ -81,7 +81,7 @@ CLASS(person_class), INTENT(IN) :: me
 CLASS(person_class), INTENT(OUT) :: you
 !! you - Class containing
 ```
-* An [AWK script](https://github.com/kgeelhood/FRAPCON4.1/pull/169/files#diff-5a6a0d7040d4afa252b528adce95640d) can be used (*nix systems) to automatically convert old Doxygen based documentation to FORD syntax, however, please check the output for errors. General conversion requires a full and robust parsing, which is not easily implemented. The [AWK](https://en.wikipedia.org/wiki/AWK) script reads input from standard input and writes output to standard output, to discourage completely blind wholesale conversion without some inspection. Example usage:
+* An [AWK script] can be used (*nix systems) to automatically convert old Doxygen based documentation to FORD syntax, however, please check the output for errors. General conversion requires a full and robust parsing, which is not easily implemented. The [AWK](https://en.wikipedia.org/wiki/AWK) script reads input from standard input and writes output to standard output, to discourage completely blind wholesale conversion without some inspection. Example usage:
 ```
 ./to_ford.awk < /path/to/source_to_convert.f90 > converted_source.f90
 # open and review converted_source.f90, e.g.,
