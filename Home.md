@@ -1,4 +1,9 @@
+<div align="center">
+
 :skull_and_crossbones: :warning: __EDITS MADE TO THE *MIRRORED* WIKI WILL BE LOST!!!__ :warning: :skull_and_crossbones:
+
+</div>
+
 
 ---
 
