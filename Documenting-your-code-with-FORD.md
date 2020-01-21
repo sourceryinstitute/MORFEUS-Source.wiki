@@ -121,13 +121,13 @@ A few steps may be taken to speed up running [FORD].
 For an example of the suggested FORD documentation style, please see
 the [style guide] page in this wiki.
 
-[FORD]: https://github.com/cmacmackin/ford
-[quite well documented]: https://github.com/cmacmackin/ford/wiki
+[FORD]: https://github.com/Fortran-FOSS-Programmers/ford
+[quite well documented]: https://github.com/Fortran-FOSS-Programmers/ford/wiki
 [python markdown]: https://python-markdown.github.io/#features
 [GFM]: https://github.github.com/gfm/
-[meta data]: https://github.com/cmacmackin/ford/wiki/Documentation-Meta-Data
-[project file]: https://github.com/cmacmackin/ford/wiki/Project-File-Options
-[command line]: https://github.com/cmacmackin/ford/wiki/Command-Line-Options
-[included]: https://github.com/cmacmackin/ford/wiki/Writing-Documentation#include-capabilities
-[writing documentation]: https://github.com/cmacmackin/ford/wiki/Writing-Documentation
+[meta data]: https://github.com/Fortran-FOSS-Programmers/ford/wiki/Documentation-Meta-Data
+[project file]: https://github.com/Fortran-FOSS-Programmers/ford/wiki/Project-File-Options
+[command line]: https://github.com/Fortran-FOSS-Programmers/ford/wiki/Command-Line-Options
+[included]: https://github.com/Fortran-FOSS-Programmers/ford/wiki/Writing-Documentation#include-capabilities
+[writing documentation]: https://github.com/Fortran-FOSS-Programmers/ford/wiki/Writing-Documentation
 [style guide]: https://github.com/sourceryinstitute/MORFEUS-Source/wiki/Code-Style-Guidelines
