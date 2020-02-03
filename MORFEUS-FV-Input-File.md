@@ -2,8 +2,8 @@ The MORFEUS input file uses the [`.json`](json_link) input file structure.  The 
 * [Geometry](#geometry)
 * [Materials](#materials)
 * [Source](#source)
-* [Boundary Conditions](#boundary_conditions)
-* [Time / Solver Info](#time_solver_info)
+* [Boundary Conditions](#boundary-conditions)
+* [Time / Solver Info](#time-solver-info)
 
 # Geometry
 <TODO>
@@ -16,8 +16,8 @@ The MORFEUS input file uses the [`.json`](json_link) input file structure.  The 
 
 # Boundary Conditions
 There are two types of high-level boundary conditions:
-* [MATH](#math_bcs) - These inputs require user-specified math solution BCs
-* [WALL](#wall_bcs) - These inputs require physics-defined types of BCs
+* [MATH](#math-bcs) - These inputs require user-specified math solution BCs
+* [WALL](#wall-bcs) - These inputs require physics-defined types of BCs
 
 ## MATH BCs
 1. Dirichlet
@@ -53,6 +53,35 @@ There are two types of high-level boundary conditions:
 ### Pressure BCs
 1. Free
 2. Prescribed
+## Example
+```json
+{
+"BCS": [
+    {
+    "surface-ids": [1,3,4],
+    "type": "math",
+    "description": "blah",
+    "id": 3,
+    "abc": [ 0.0, 0.0, 0.0 ]
+    },
+    {
+    "surface-ids": [2,5],
+    "type": "wall",
+    "description": "blah",
+    "temperature": {
+        "id" : 1,
+        "value": 500.0
+    },
+    "stress": {
+        "id" : 1
+    },
+    "velocity": {
+        "id" : 1
+    }
+    }
+    ]
+}
+```
 # Time / Solver Info
 <TODO>
 
@@ -60,8 +89,8 @@ There are two types of high-level boundary conditions:
 [Geometry]: #geometry
 [Materials]: #materials
 [Source]: #source
-[Boundary Conditions]: #boundary_conditions
-[MATH BCs]: #math_bcs
-[WALL BCs]: #wall_bcs
-[Time / Solver Info]: #time_solver_info
+[Boundary Conditions]: #boundary-conditions
+[MATH BCs]: #math-bcs
+[WALL BCs]: #wall-bcs
+[Time / Solver Info]: #time-solver-info
 [json_link]: https://json.org
